@@ -3,7 +3,7 @@
 
 package:
   name: r-tpea
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6a9334fe91ac416ef570aef9d780f9132e7927edf4e3b2cffa59b08f116a40a4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
